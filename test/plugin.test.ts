@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runResolveUrl, runThreadList } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runResolveUrl, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin from '../src/index'
 
 // The fixture is a small hand-written file in the shape of futapo's <board>_lively.txt.

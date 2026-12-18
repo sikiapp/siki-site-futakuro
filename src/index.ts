@@ -10,7 +10,7 @@
 //   https://futapo.futakuro.com/?server=<board>        → board
 
 // Only types come from the SDK, so the bundle holds this file's code alone.
-import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from 'siki-site-plugin-sdk'
+import type { BoardInfo, BoardRef, SiteContext, SitePlugin, SiteRef, ThreadPage, ThreadRow } from '@romtenma/siki-site-plugin-sdk'
 
 const HOST = 'futapo.futakuro.com'
 const ORIGIN = `https://${HOST}`
